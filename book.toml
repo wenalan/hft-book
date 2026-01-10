@@ -1,0 +1,15 @@
+
+[book]
+title = "HFT 系统关键组件：设计与优化指南"
+authors = ["Alan"]
+language = "zh"
+src = "src"
+
+[build]
+build-dir = "book"
+
+[output.html]
+default-theme = "light"
+preferred-dark-theme = "navy"
+git-repository-url = ""
+edit-url-template = ""
